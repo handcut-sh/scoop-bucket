@@ -1,0 +1,37 @@
+{
+    "version": "0.3.1",
+    "description": "Fast, native disk usage analyzer and cleaner that highlights replaceable caches, builds, and AI models in red",
+    "homepage": "https://handcut-sh.github.io/shinku/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/handcut-sh/shinku/releases/download/v0.3.1/Shinku-0.3.1-windows-x64-portable.zip",
+            "hash": "332024d82fe9a1412ce6f4e861dd86ea7b8893c3b1f4f64ef66bc18df4eab61d"
+        }
+    },
+    "bin": [
+        [
+            "Shinku.exe",
+            "shinku"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Shinku.exe",
+            "Shinku"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/handcut-sh/shinku"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/handcut-sh/shinku/releases/download/v$version/Shinku-$version-windows-x64-portable.zip",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS"
+                }
+            }
+        }
+    }
+}
