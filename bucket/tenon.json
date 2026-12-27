@@ -1,12 +1,12 @@
 {
-    "version": "0.21.0",
+    "version": "0.21.1",
     "description": "Fast, GPU-accelerated Git client for Windows, WSL, macOS, and Linux",
     "homepage": "https://handcut-sh.github.io/tenon/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/handcut-sh/tenon/releases/download/v0.21.0/tenon-0.21.0-windows-x64.exe#/tenon.exe",
-            "hash": "aa6a4b3baed1b2d1a5ccfa32a2f001a3ff81aa626a38facd959ae548a2e6c767"
+            "url": "https://github.com/handcut-sh/tenon/releases/download/v0.21.1/tenon-0.21.1-windows-x64.exe#/tenon.exe",
+            "hash": "aa443f8a3f03e18745ef25540ef0f1a221e46115975d322a31a1907df0b172b9"
         }
     },
     "bin": "tenon.exe",
