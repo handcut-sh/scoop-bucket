@@ -16,3 +16,7 @@ scoop install handcut/tenon
 |---|---|
 | [**Shinku**](https://github.com/handcut-sh/shinku) | Fast, native disk usage analyzer & cleaner that highlights replaceable caches, builds, and AI models in red |
 | [**Tenon**](https://github.com/handcut-sh/tenon) | Fast, GPU-accelerated Git client with instant live refresh, native-speed WSL repos, and worktrees |
+
+## License
+
+[MIT](LICENSE)
